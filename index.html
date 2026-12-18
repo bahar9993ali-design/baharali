@@ -1,0 +1,2794 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Bahar Ali — Study Notes, Presentations &amp; Assignments</title>
+    <meta
+      name="description"
+      content="Order custom Study Notes, Presentations, and Assignments for School, College, and University directly via WhatsApp or email."
+    />
+    <meta property="og:title" content="Bahar Ali — Study Notes, Presentations &amp; Assignments" />
+    <meta
+      property="og:description"
+      content="Order custom Study Notes, Presentations, and Assignments for School, College, and University directly via WhatsApp or email."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Mukta:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #faf8f2;
+        --card: #ffffff;
+        --ink: #1c2541;
+        --hero-bg: #0b1023;
+        --hero-text: #faf8f2;
+        --hero-muted: #c8cde0;
+        --yellow: #ffe45c;
+        --yellow-hover: #f5d842;
+        --yellow-ink: #0d1020;
+        --muted: #5b6482;
+        --border: #d9d6c8;
+        --error: #b3261e;
+        --wa-green: #1a7f4b;
+        --wa-green-hover: #15693e;
+        --email-bg: #1c2541;
+        --email-hover: #141b30;
+        --email-text: #ffffff;
+        --email-border: #1c2541;
+        --card-selected-bg: #fffbe0;
+        --card-selected-border: #1c2541;
+        --input-bg: #ffffff;
+        --accent-control: #1c2541;
+        --preview-bg: #f3f0e6;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #12162a;
+          --card: #1b2140;
+          --ink: #eef0fa;
+          --hero-bg: #0b1023;
+          --hero-text: #eef0fa;
+          --hero-muted: #c2c8e0;
+          --yellow: #ffe45c;
+          --yellow-hover: #f5d842;
+          --yellow-ink: #0d1020;
+          --muted: #a9b2cf;
+          --border: #323b63;
+          --error: #ff948a;
+          --wa-green: #1a7f4b;
+          --wa-green-hover: #219459;
+          --email-bg: #263159;
+          --email-hover: #303d6e;
+          --email-text: #eef0fa;
+          --email-border: #4a5788;
+          --card-selected-bg: #242b52;
+          --card-selected-border: #ffe45c;
+          --input-bg: #141933;
+          --accent-control: #ffe45c;
+          --preview-bg: #141933;
+        }
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--bg);
+        color: var(--ink);
+        font-family: "Mukta", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 17px;
+        line-height: 1.6;
+        padding-top: max(20px, env(safe-area-inset-top));
+        padding-right: max(18px, env(safe-area-inset-right));
+        padding-bottom: max(40px, env(safe-area-inset-bottom));
+        padding-left: max(18px, env(safe-area-inset-left));
+      }
+
+      .page {
+        max-width: 640px;
+        margin: 0 auto;
+        width: 100%;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Lora", Georgia, "Times New Roman", serif;
+        line-height: 1.25;
+        margin: 0;
+        color: inherit;
+      }
+
+      /* ===== HERO CARD ===== */
+      .hero {
+        position: relative;
+        overflow: hidden;
+        background:
+          radial-gradient(circle at 18% 24%, rgba(255, 240, 170, 0.55) 0 1.2px, transparent 2px),
+          radial-gradient(circle at 82% 20%, rgba(255, 240, 170, 0.45) 0 1.3px, transparent 2px),
+          radial-gradient(circle at 74% 48%, rgba(210, 228, 255, 0.4) 0 1px, transparent 2px),
+          radial-gradient(circle at 26% 62%, rgba(255, 240, 170, 0.35) 0 1px, transparent 2px),
+          radial-gradient(circle at 50% 42%, rgba(245, 200, 66, 0.16) 0%, rgba(11, 16, 35, 0) 64%),
+          linear-gradient(160deg, #0b1023 0%, #0d1530 55%, #0b1023 100%);
+        color: var(--hero-text);
+        border: 1px solid rgba(255, 228, 92, 0.34);
+        border-radius: 16px;
+        padding: 30px 24px 28px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        box-shadow: 0 20px 44px -22px rgba(8, 16, 36, 0.62);
+      }
+
+      /* Gold Circle Logo Badge with Letter "B" */
+      .brand-lockup {
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 6px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .brand-badge {
+        width: 62px;
+        height: 62px;
+        border-radius: 50%;
+        background: linear-gradient(145deg, #121c3d 0%, #0b1023 100%);
+        border: 2.5px solid #e6b93c;
+        box-shadow: 0 0 0 4px #0b1023, 0 0 0 5.5px rgba(255, 228, 92, 0.45), 0 0 22px rgba(255, 216, 77, 0.25);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 9px;
+      }
+
+      .brand-letter {
+        font-family: "Lora", Georgia, "Times New Roman", serif;
+        font-size: 34px;
+        font-weight: 700;
+        line-height: 1;
+        background: linear-gradient(135deg, #fff5be 0%, #ffd84d 50%, #d4971a 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: #ffe45c;
+        -webkit-text-fill-color: transparent;
+        transform: translateY(-1px);
+      }
+
+      .brand-name {
+        font-family: "Mukta", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 0.8rem;
+        font-weight: 600;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: #f3dc8a;
+        line-height: 1.2;
+      }
+
+      /* Astronaut floating near logo, looking down at the glowing open book */
+      .hero-stage {
+        position: relative;
+        width: 100%;
+        max-width: 280px;
+        height: 122px;
+        margin: 2px auto 8px;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        user-select: none;
+      }
+
+      .hero-orbit {
+        position: absolute;
+        width: 186px;
+        height: 68px;
+        bottom: 6px;
+        left: 50%;
+        transform: translateX(-50%);
+        border-radius: 50%;
+        border: 1px dashed rgba(255, 228, 92, 0.24);
+        pointer-events: none;
+      }
+
+      .hero-astronaut {
+        position: absolute;
+        top: -2px;
+        left: 16%;
+        font-size: 3.1rem;
+        line-height: 1;
+        display: inline-block;
+        filter: drop-shadow(0 6px 14px rgba(255, 228, 92, 0.28));
+        transform-origin: center center;
+        animation: astronautFloat 3.8s ease-in-out infinite;
+        z-index: 2;
+      }
+
+      .hero-sparkle {
+        position: absolute;
+        font-size: 1rem;
+        line-height: 1;
+        opacity: 0.85;
+        animation: sparklePulse 2.8s ease-in-out infinite;
+        pointer-events: none;
+      }
+
+      .hero-sparkle-1 {
+        top: 10px;
+        right: 20%;
+        animation-delay: 0.4s;
+      }
+
+      .hero-sparkle-2 {
+        bottom: 42px;
+        right: 12%;
+        font-size: 0.82rem;
+        animation-delay: 1.2s;
+      }
+
+      .hero-book-wrap {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 1;
+      }
+
+      .hero-book-emoji {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 4.5rem;
+        line-height: 1;
+        padding: 10px 20px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(255, 228, 92, 0.26) 0%, rgba(11, 16, 35, 0) 72%);
+        animation: bookGlow 4.2s ease-in-out infinite;
+      }
+
+      @keyframes astronautFloat {
+        0%,
+        100% {
+          transform: translateY(0px) translateX(0px) rotate(16deg);
+        }
+        50% {
+          transform: translateY(-10px) translateX(6px) rotate(23deg);
+        }
+      }
+
+      @keyframes bookGlow {
+        0%,
+        100% {
+          transform: translateY(0px);
+          filter: drop-shadow(0 6px 14px rgba(255, 216, 77, 0.22));
+        }
+        50% {
+          transform: translateY(-3px);
+          filter: drop-shadow(0 8px 22px rgba(255, 216, 77, 0.42));
+        }
+      }
+
+      @keyframes sparklePulse {
+        0%,
+        100% {
+          opacity: 0.4;
+          transform: scale(0.88);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.12);
+        }
+      }
+
+      .hero-body {
+        width: 100%;
+        max-width: 500px;
+      }
+
+      .hero-title {
+        font-size: 2.3rem;
+        font-weight: 700;
+        letter-spacing: -0.015em;
+        margin: 2px 0 10px;
+        line-height: 1.18;
+      }
+
+      .hero-title .hl {
+        background: linear-gradient(110deg, #fff5be 0%, #ffd84d 40%, #f2b724 72%, #ffe88a 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: #ffe45c;
+        -webkit-text-fill-color: transparent;
+        box-shadow: inset 0 -0.09em 0 rgba(255, 224, 102, 0.55);
+      }
+
+      .hero-tagline {
+        margin: 0 auto 22px;
+        color: #cfd6eb;
+        font-size: 0.99rem;
+        line-height: 1.52;
+        max-width: 470px;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .hero-actions .btn {
+        min-width: 152px;
+      }
+
+      /* ===== BUTTONS ===== */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 10px 20px;
+        border-radius: 6px;
+        font-family: inherit;
+        font-size: 1rem;
+        font-weight: 600;
+        line-height: 1.2;
+        text-decoration: none;
+        cursor: pointer;
+        border: 1px solid transparent;
+        text-align: center;
+      }
+
+      .btn:focus-visible {
+        outline: 3px solid var(--yellow);
+        outline-offset: 2px;
+      }
+
+      .btn-yellow {
+        background: linear-gradient(135deg, #ffe97d 0%, #f5c638 55%, #de9e14 100%);
+        color: #0b1224;
+        border-color: rgba(255, 233, 125, 0.65);
+      }
+
+      .btn-yellow:hover {
+        background: linear-gradient(135deg, #fff09e 0%, #ffd24d 55%, #eaac20 100%);
+      }
+
+      .btn-wa-hero {
+        background: linear-gradient(135deg, #21a666 0%, #17824d 60%, #11663d 100%);
+        color: #ffffff;
+        border-color: rgba(65, 214, 141, 0.45);
+      }
+
+      .btn-wa-hero:hover {
+        background: linear-gradient(135deg, #26b872 0%, #1c9358 60%, #147747 100%);
+      }
+
+      .btn-whatsapp {
+        background-color: var(--wa-green);
+        color: #ffffff;
+        border-color: var(--wa-green);
+        flex: 1 1 210px;
+      }
+
+      .btn-whatsapp:hover {
+        background-color: var(--wa-green-hover);
+      }
+
+      .btn-email {
+        background-color: var(--email-bg);
+        color: var(--email-text);
+        border-color: var(--email-border);
+        flex: 1 1 190px;
+      }
+
+      .btn-email:hover {
+        background-color: var(--email-hover);
+      }
+
+      .btn-secondary {
+        background-color: var(--card);
+        color: var(--ink);
+        border-color: var(--border);
+        flex: 1 1 160px;
+      }
+
+      .btn-secondary:hover {
+        border-color: var(--ink);
+      }
+
+      /* ===== INTRO ===== */
+      .intro {
+        color: var(--muted);
+        margin: 22px 0 26px;
+        font-size: 1rem;
+        line-height: 1.55;
+      }
+
+      /* ===== SECTIONS ===== */
+      .section {
+        margin-bottom: 30px;
+      }
+
+      .section-title {
+        font-size: 1.38rem;
+        font-weight: 700;
+        margin-bottom: 14px;
+        color: var(--ink);
+      }
+
+      .section-title .num-hl {
+        box-shadow: inset 0 -0.22em 0 var(--yellow);
+        padding-right: 2px;
+      }
+
+      /* ===== ORDER TYPE RADIO CARDS + WAVE SUBGROUPS ===== */
+      .radio-list {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .order-item {
+        background-color: var(--card);
+        border: 1.5px solid var(--border);
+        border-radius: 12px;
+        overflow: hidden;
+        transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .order-item:hover {
+        border-color: var(--ink);
+      }
+
+      .order-item.is-selected {
+        background-color: var(--card-selected-bg);
+        border-color: var(--card-selected-border);
+        box-shadow: 0 10px 22px -18px rgba(15, 25, 55, 0.45);
+      }
+
+      .radio-card {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 14px 16px;
+        cursor: pointer;
+        width: 100%;
+        position: relative;
+      }
+
+      .radio-input {
+        width: 20px;
+        height: 20px;
+        margin: 4px 0 0;
+        flex-shrink: 0;
+        accent-color: var(--accent-control);
+        cursor: pointer;
+      }
+
+      .radio-input:focus-visible {
+        outline: 3px solid var(--yellow);
+        outline-offset: 2px;
+      }
+
+      .cat-icon {
+        font-size: 1.35rem;
+        line-height: 1.2;
+        flex-shrink: 0;
+        margin-top: 1px;
+      }
+
+      .radio-text {
+        flex: 1 1 auto;
+        min-width: 0;
+      }
+
+      .radio-title {
+        display: block;
+        font-weight: 700;
+        font-size: 1.04rem;
+        line-height: 1.35;
+        color: var(--ink);
+      }
+
+      .radio-info {
+        display: block;
+        font-size: 0.9rem;
+        color: var(--muted);
+        margin-top: 2px;
+        line-height: 1.4;
+      }
+
+      .radio-price {
+        flex-shrink: 0;
+        font-weight: 700;
+        font-size: 0.94rem;
+        color: var(--ink);
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+        padding-top: 2px;
+      }
+
+      /* ===== PRICE LIST CARD (interactive wave accordion) ===== */
+      .price-card {
+        background-color: var(--card);
+        border: 1.5px solid var(--border);
+        border-radius: 12px;
+        overflow: hidden;
+      }
+
+      .price-row {
+        border-bottom: 1px solid var(--border);
+        position: relative;
+      }
+
+      .price-row:last-child {
+        border-bottom: 0;
+      }
+
+      .price-row-trigger {
+        width: 100%;
+        text-align: left;
+        background: transparent;
+        border: 0;
+        padding: 15px 18px;
+        cursor: pointer;
+        font-family: inherit;
+        color: var(--ink);
+        display: block;
+        position: relative;
+        transition: background-color 0.2s ease;
+      }
+
+      .price-row-trigger:hover {
+        background-color: var(--card-selected-bg);
+      }
+
+      .price-row-trigger:focus-visible {
+        outline: 3px solid var(--yellow);
+        outline-offset: -3px;
+      }
+
+      .price-row.is-open .price-row-trigger {
+        background-color: var(--card-selected-bg);
+      }
+
+      .price-row-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .price-service-wrap {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        min-width: 0;
+      }
+
+      .price-service {
+        font-weight: 700;
+        font-size: 1.04rem;
+        color: var(--ink);
+        line-height: 1.35;
+      }
+
+      .price-right {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        flex-shrink: 0;
+      }
+
+      .price-amount {
+        font-weight: 700;
+        font-size: 0.98rem;
+        color: var(--ink);
+        font-variant-numeric: tabular-nums;
+        box-shadow: inset 0 -0.22em 0 var(--yellow);
+        white-space: nowrap;
+      }
+
+      .row-chevron {
+        font-size: 0.85rem;
+        color: var(--muted);
+        display: inline-block;
+        transition: transform 0.28s ease;
+      }
+
+      .price-row.is-open .row-chevron {
+        transform: rotate(180deg);
+        color: var(--ink);
+      }
+
+      .price-note {
+        margin: 6px 0 0 31px;
+        font-size: 0.88rem;
+        color: var(--muted);
+        line-height: 1.45;
+      }
+
+      /* ===== WATER WAVE OPENING ANIMATION ===== */
+      .wave-panel {
+        display: none;
+        position: relative;
+        overflow: hidden;
+        padding: 0 16px 14px;
+        background:
+          linear-gradient(
+            180deg,
+            rgba(38, 130, 198, 0.1) 0%,
+            rgba(245, 200, 66, 0.06) 45%,
+            transparent 100%
+          );
+      }
+
+      .wave-panel.is-open {
+        display: block;
+        animation: waveOpen 0.56s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        transform-origin: top center;
+      }
+
+      .wave-crest {
+        position: relative;
+        height: 4px;
+        margin: 0 -16px 11px;
+        overflow: hidden;
+        background: linear-gradient(
+          90deg,
+          rgba(38, 130, 198, 0.16) 0%,
+          rgba(33, 166, 102, 0.35) 35%,
+          rgba(255, 216, 77, 0.55) 65%,
+          rgba(38, 130, 198, 0.16) 100%
+        );
+      }
+
+      .wave-crest::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          rgba(255, 255, 255, 0.78) 50%,
+          transparent 100%
+        );
+        transform: translateX(-100%);
+      }
+
+      .wave-panel.is-open .wave-crest::after {
+        animation: waveSweep 0.75s ease-out forwards;
+      }
+
+      .wave-ripple-ring {
+        position: absolute;
+        left: 50%;
+        top: 0;
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(56, 162, 232, 0.32) 0%,
+          rgba(255, 216, 77, 0.22) 55%,
+          transparent 75%
+        );
+        transform: translate(-50%, -50%) scale(0.2);
+        pointer-events: none;
+        opacity: 0;
+      }
+
+      .wave-panel.is-open .wave-ripple-ring {
+        animation: waterRipple 0.78s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+
+      @keyframes waveOpen {
+        0% {
+          opacity: 0;
+          clip-path: ellipse(12% 0% at 50% 0%);
+          transform: translateY(-6px);
+        }
+        45% {
+          opacity: 0.92;
+          clip-path: ellipse(76% 68% at 50% 0%);
+          transform: translateY(1px);
+        }
+        100% {
+          opacity: 1;
+          clip-path: ellipse(140% 150% at 50% 0%);
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes waterRipple {
+        0% {
+          opacity: 0.9;
+          transform: translate(-50%, -50%) scale(0.25);
+        }
+        100% {
+          opacity: 0;
+          transform: translate(-50%, -30%) scale(12);
+        }
+      }
+
+      @keyframes waveSweep {
+        0% {
+          transform: translateX(-100%);
+        }
+        100% {
+          transform: translateX(100%);
+        }
+      }
+
+      .subgroup-label {
+        margin: 0 0 8px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+      }
+
+      .subgroup-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .subgroup-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 7px 12px;
+        border-radius: 8px;
+        border: 1.5px solid var(--border);
+        background-color: var(--card);
+        color: var(--ink);
+        font-family: inherit;
+        font-size: 0.88rem;
+        font-weight: 600;
+        line-height: 1.25;
+        cursor: pointer;
+        transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
+      }
+
+      .subgroup-btn:hover {
+        border-color: var(--ink);
+        transform: translateY(-1px);
+      }
+
+      .subgroup-btn:focus-visible {
+        outline: 3px solid var(--yellow);
+        outline-offset: 2px;
+      }
+
+      .subgroup-btn.is-active {
+        background-color: #0d1530;
+        color: #ffe88a;
+        border-color: #e6b93c;
+      }
+
+      .wave-panel.is-open .subgroup-btn {
+        animation: chipFloatIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+
+      .wave-panel.is-open .subgroup-btn:nth-child(2) {
+        animation-delay: 0.05s;
+      }
+
+      .wave-panel.is-open .subgroup-btn:nth-child(3) {
+        animation-delay: 0.1s;
+      }
+
+      .wave-panel.is-open .subgroup-btn:nth-child(4) {
+        animation-delay: 0.15s;
+      }
+
+      @keyframes chipFloatIn {
+        0% {
+          opacity: 0;
+          transform: translateY(8px) scale(0.95);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+
+      .service-hint {
+        margin: -6px 0 12px;
+        font-size: 0.88rem;
+        color: var(--muted);
+      }
+
+      /* ===== SELECTED ORDERS SUMMARY ===== */
+      .selected-summary {
+        display: none;
+        margin-top: 12px;
+        padding: 12px 14px;
+        border-radius: 10px;
+        border: 1.5px solid var(--card-selected-border);
+        background-color: var(--card-selected-bg);
+      }
+
+      .selected-summary.is-visible {
+        display: block;
+      }
+
+      .selected-summary-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 6px;
+      }
+
+      .selected-summary-title {
+        margin: 0;
+        font-size: 0.88rem;
+        font-weight: 700;
+        color: var(--ink);
+      }
+
+      .btn-clear-selection {
+        background: transparent;
+        border: 0;
+        padding: 2px 6px;
+        font-family: inherit;
+        font-size: 0.84rem;
+        font-weight: 600;
+        color: var(--muted);
+        text-decoration: underline;
+        cursor: pointer;
+      }
+
+      .btn-clear-selection:hover {
+        color: var(--ink);
+      }
+
+      .btn-clear-selection:focus-visible {
+        outline: 3px solid var(--yellow);
+        outline-offset: 2px;
+        border-radius: 4px;
+      }
+
+      .selected-summary-list {
+        margin: 0;
+        padding-left: 18px;
+        font-size: 0.92rem;
+        line-height: 1.5;
+        color: var(--ink);
+      }
+
+      .bottom-note {
+        margin: 22px 0 0;
+        padding: 14px 16px;
+        background-color: var(--card-selected-bg);
+        border: 1.5px solid var(--border);
+        border-radius: 10px;
+        text-align: center;
+        font-size: 0.96rem;
+        font-weight: 600;
+        color: var(--ink);
+        line-height: 1.5;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        .price-amount {
+          box-shadow: inset 0 -0.14em 0 rgba(255, 228, 92, 0.6);
+        }
+      }
+
+      /* ===== ETEA NOTES ===== */
+      .etea-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .etea-card {
+        background-color: var(--card);
+        border: 1.5px solid var(--border);
+        border-radius: 12px;
+        padding: 18px 20px;
+      }
+
+      .etea-card-featured {
+        border-color: var(--card-selected-border);
+        background-color: var(--card-selected-bg);
+      }
+
+      .etea-header {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .etea-title {
+        margin: 0;
+        font-family: "Lora", Georgia, "Times New Roman", serif;
+        font-weight: 700;
+        font-size: 1.12rem;
+        line-height: 1.35;
+        color: var(--ink);
+      }
+
+      .etea-price {
+        font-weight: 700;
+        font-size: 1rem;
+        color: var(--ink);
+        font-variant-numeric: tabular-nums;
+        box-shadow: inset 0 -0.22em 0 var(--yellow);
+        white-space: nowrap;
+      }
+
+      .etea-desc {
+        margin: 10px 0 0;
+        font-size: 0.96rem;
+        line-height: 1.55;
+        color: var(--ink);
+      }
+
+      .etea-tags {
+        margin: 12px 0 0;
+        padding-top: 10px;
+        border-top: 1px dashed var(--border);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px 8px;
+        font-size: 0.84rem;
+        font-weight: 600;
+        color: var(--muted);
+      }
+
+      .etea-tag {
+        color: var(--ink);
+        letter-spacing: 0.01em;
+      }
+
+      .etea-sep {
+        color: var(--muted);
+        opacity: 0.7;
+        user-select: none;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        .etea-price {
+          box-shadow: inset 0 -0.14em 0 rgba(255, 228, 92, 0.6);
+        }
+      }
+
+      /* ===== DELIVERY TIME ===== */
+      .delivery-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .delivery-card {
+        background-color: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 18px 16px;
+        text-align: center;
+      }
+
+      .delivery-icon {
+        display: block;
+        font-size: 1.75rem;
+        line-height: 1.1;
+        margin-bottom: 6px;
+      }
+
+      .delivery-label {
+        display: block;
+        font-weight: 600;
+        font-size: 0.96rem;
+        color: var(--muted);
+        margin-bottom: 4px;
+      }
+
+      .delivery-time {
+        display: inline-block;
+        font-family: "Lora", Georgia, "Times New Roman", serif;
+        font-weight: 700;
+        font-size: 1.25rem;
+        color: var(--ink);
+        box-shadow: inset 0 -0.22em 0 var(--yellow);
+        font-variant-numeric: tabular-nums;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        .delivery-time {
+          box-shadow: inset 0 -0.14em 0 rgba(255, 228, 92, 0.6);
+        }
+      }
+
+      /* ===== SAMPLE NOTES ===== */
+      .sample-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .sample-card {
+        background-color: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 18px 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .sample-icon {
+        font-size: 1.85rem;
+        line-height: 1;
+      }
+
+      .sample-title {
+        font-weight: 600;
+        font-size: 1.04rem;
+        line-height: 1.35;
+        color: var(--ink);
+        margin: 0;
+        flex: 1 1 auto;
+      }
+
+      .sample-btn {
+        width: 100%;
+        min-height: 44px;
+        padding: 8px 14px;
+        font-size: 0.95rem;
+      }
+
+      /* ===== REVIEWS ===== */
+      .reviews-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 14px;
+      }
+
+      .reviews-header .section-title {
+        margin-bottom: 0;
+      }
+
+      .happy-students {
+        font-weight: 700;
+        font-size: 1rem;
+        color: var(--ink);
+        box-shadow: inset 0 -0.22em 0 var(--yellow);
+        white-space: nowrap;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        .happy-students {
+          box-shadow: inset 0 -0.14em 0 rgba(255, 228, 92, 0.6);
+        }
+      }
+
+      .reviews-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .review-card {
+        background-color: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 16px 18px;
+      }
+
+      .review-stars {
+        font-size: 1rem;
+        line-height: 1.2;
+        letter-spacing: 1px;
+        margin: 0 0 6px;
+      }
+
+      .review-quote {
+        margin: 0 0 6px;
+        font-size: 1.02rem;
+        color: var(--ink);
+        line-height: 1.45;
+      }
+
+      .review-author {
+        margin: 0;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--muted);
+      }
+
+      /* ===== BOTTOM CUSTOM NOTES REQUEST BOX ===== */
+      .custom-request-box {
+        margin-top: 26px;
+        padding: 28px 22px;
+        border-radius: 16px;
+        text-align: center;
+        background:
+          radial-gradient(circle at 50% 0%, rgba(245, 200, 66, 0.2) 0%, rgba(11, 16, 35, 0) 68%),
+          linear-gradient(160deg, #0b1023 0%, #0f1b3d 55%, #0b1023 100%);
+        border: 1.5px solid rgba(255, 228, 92, 0.42);
+        color: #f4f6fc;
+        box-shadow: 0 20px 40px -24px rgba(8, 16, 36, 0.65);
+      }
+
+      .custom-request-icon {
+        display: inline-block;
+        font-size: 2.3rem;
+        line-height: 1;
+        margin-bottom: 10px;
+      }
+
+      .custom-request-title {
+        margin: 0 0 10px;
+        font-family: "Lora", Georgia, "Times New Roman", serif;
+        font-size: 1.48rem;
+        font-weight: 700;
+        line-height: 1.25;
+        color: #ffe88a;
+      }
+
+      .custom-request-text {
+        margin: 0 auto 20px;
+        max-width: 500px;
+        font-size: 0.98rem;
+        line-height: 1.58;
+        color: #d5dced;
+      }
+
+      .btn-ask-whatsapp {
+        display: inline-flex;
+        min-height: 52px;
+        padding: 12px 28px;
+        font-size: 1.05rem;
+        font-weight: 700;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #21a666 0%, #17824d 60%, #11663d 100%);
+        color: #ffffff;
+        border: 1px solid rgba(65, 214, 141, 0.55);
+      }
+
+      .btn-ask-whatsapp:hover {
+        background: linear-gradient(135deg, #26b872 0%, #1c9358 60%, #147747 100%);
+      }
+
+      /* ===== BOTTOM ORDER ON WHATSAPP CTA ===== */
+      .bottom-cta-wrap {
+        margin-top: 22px;
+      }
+
+      .btn-whatsapp-big {
+        display: flex;
+        width: 100%;
+        min-height: 56px;
+        padding: 14px 24px;
+        font-size: 1.12rem;
+        font-weight: 700;
+        background: linear-gradient(135deg, #21a666 0%, #17824d 60%, #11663d 100%);
+        color: #ffffff;
+        border: 1px solid rgba(65, 214, 141, 0.45);
+        border-radius: 10px;
+      }
+
+      .btn-whatsapp-big:hover {
+        background: linear-gradient(135deg, #26b872 0%, #1c9358 60%, #147747 100%);
+      }
+
+      /* ===== SAMPLE MODAL ===== */
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        background-color: rgba(8, 12, 26, 0.72);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 18px;
+        z-index: 1000;
+      }
+
+      .modal-backdrop.is-open {
+        display: flex;
+      }
+
+      .modal-dialog {
+        width: 100%;
+        max-width: 520px;
+        max-height: 85vh;
+        overflow-y: auto;
+        background-color: var(--card);
+        color: var(--ink);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 22px;
+      }
+
+      .modal-top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 12px;
+      }
+
+      .modal-title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--ink);
+      }
+
+      .modal-close {
+        min-height: 36px;
+        min-width: 36px;
+        padding: 4px 10px;
+        border-radius: 6px;
+        border: 1px solid var(--border);
+        background-color: var(--bg);
+        color: var(--ink);
+        font-family: inherit;
+        font-size: 0.92rem;
+        font-weight: 600;
+        cursor: pointer;
+        flex-shrink: 0;
+      }
+
+      .modal-close:focus-visible {
+        outline: 3px solid var(--yellow);
+        outline-offset: 2px;
+      }
+
+      .sample-content {
+        background-color: var(--preview-bg);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 16px;
+        margin-bottom: 16px;
+        font-size: 0.95rem;
+        line-height: 1.55;
+        white-space: pre-wrap;
+        color: var(--ink);
+      }
+
+      .modal-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      @media (max-width: 480px) {
+        .delivery-grid,
+        .sample-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ===== FORM CARD ===== */
+      .form-card {
+        background-color: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 20px;
+      }
+
+      .field {
+        margin-bottom: 18px;
+      }
+
+      .field:last-of-type {
+        margin-bottom: 22px;
+      }
+
+      .field-label {
+        display: block;
+        font-weight: 600;
+        font-size: 0.98rem;
+        margin-bottom: 6px;
+        color: var(--ink);
+      }
+
+      .field-input,
+      .field-select,
+      .field-textarea {
+        width: 100%;
+        padding: 11px;
+        border: 1.5px solid var(--border);
+        border-radius: 6px;
+        background-color: var(--input-bg);
+        color: var(--ink);
+        font-family: inherit;
+        font-size: 1rem;
+        line-height: 1.45;
+      }
+
+      .field-textarea {
+        min-height: 116px;
+        resize: vertical;
+      }
+
+      .field-input::placeholder,
+      .field-textarea::placeholder {
+        color: var(--muted);
+        opacity: 0.78;
+      }
+
+      .field-input:focus,
+      .field-select:focus,
+      .field-textarea:focus {
+        outline: 3px solid var(--yellow);
+        outline-offset: 2px;
+        border-color: var(--ink);
+      }
+
+      .field-input.is-invalid,
+      .field-select.is-invalid,
+      .field-textarea.is-invalid {
+        border-color: var(--error);
+      }
+
+      .error-text {
+        margin: 6px 0 0;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--error);
+        line-height: 1.35;
+      }
+
+      .error-text:empty {
+        display: none;
+      }
+
+      .summary-error {
+        margin: 0 0 14px;
+        font-size: 0.95rem;
+        font-weight: 600;
+        color: var(--error);
+        line-height: 1.4;
+      }
+
+      .summary-error:empty {
+        display: none;
+      }
+
+      .send-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .privacy-hint {
+        margin: 16px 0 0;
+        font-size: 0.88rem;
+        color: var(--muted);
+        line-height: 1.5;
+      }
+
+      /* ===== ORDER MESSAGE PREVIEW ===== */
+      .preview-card {
+        margin-top: 20px;
+        background-color: var(--card);
+        border: 1.5px solid var(--wa-green);
+        border-radius: 12px;
+        padding: 20px;
+        display: none;
+      }
+
+      .preview-card.is-visible {
+        display: block;
+      }
+
+      .preview-heading {
+        font-size: 1.15rem;
+        font-weight: 700;
+        margin-bottom: 6px;
+        color: var(--ink);
+      }
+
+      .preview-sub {
+        margin: 0 0 12px;
+        font-size: 0.92rem;
+        color: var(--muted);
+        line-height: 1.45;
+      }
+
+      .preview-box {
+        margin: 0 0 14px;
+        padding: 14px;
+        border-radius: 8px;
+        background-color: var(--preview-bg);
+        border: 1px solid var(--border);
+        color: var(--ink);
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.9rem;
+        line-height: 1.55;
+        white-space: pre-wrap;
+        word-break: break-word;
+      }
+
+      .preview-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .copy-feedback {
+        margin: 10px 0 0;
+        font-size: 0.88rem;
+        font-weight: 600;
+        color: var(--wa-green);
+      }
+
+      .copy-feedback:empty {
+        display: none;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        .section-title .num-hl {
+          box-shadow: inset 0 -0.14em 0 rgba(255, 228, 92, 0.55);
+        }
+
+        .hero-title .hl {
+          box-shadow: inset 0 -0.14em 0 var(--yellow);
+        }
+
+        .field-input:focus,
+        .field-select:focus,
+        .field-textarea:focus {
+          border-color: var(--yellow);
+        }
+
+        .copy-feedback {
+          color: var(--yellow);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .hero-astronaut,
+        .hero-book-emoji,
+        .hero-sparkle,
+        .wave-panel.is-open,
+        .wave-panel.is-open .wave-crest::after,
+        .wave-panel.is-open .wave-ripple-ring,
+        .wave-panel.is-open .subgroup-btn {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+
+      @media (max-width: 440px) {
+        .hero {
+          padding: 22px 14px 24px;
+        }
+
+        .hero-title {
+          font-size: 1.85rem;
+        }
+
+        .hero-stage {
+          height: 112px;
+        }
+
+        .hero-astronaut {
+          font-size: 2.75rem;
+          left: 10%;
+        }
+
+        .form-card,
+        .preview-card {
+          padding: 16px;
+        }
+
+        .radio-card {
+          padding: 13px 12px;
+          gap: 10px;
+        }
+
+        .price-note {
+          margin-left: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <!-- 1. Hero Card -->
+      <header class="hero">
+        <!-- Gold Circle Logo Badge -->
+        <div class="brand-lockup" aria-label="Bahar Ali logo">
+          <div class="brand-badge" aria-hidden="true">
+            <span class="brand-letter">B</span>
+          </div>
+          <span class="brand-name">Bahar Ali</span>
+        </div>
+
+        <!-- Floating Astronaut looking at Open Book -->
+        <div class="hero-stage" aria-hidden="true">
+          <span class="hero-orbit"></span>
+          <span class="hero-astronaut">👨‍🚀</span>
+          <span class="hero-sparkle hero-sparkle-1">✨</span>
+          <span class="hero-sparkle hero-sparkle-2">⭐</span>
+          <div class="hero-book-wrap">
+            <span class="hero-book-emoji">📖</span>
+          </div>
+        </div>
+
+        <div class="hero-body">
+          <h1 class="hero-title"><span class="hl">Bahar Ali</span></h1>
+          <p class="hero-tagline">
+            Study Notes, Presentations, and Assignments available for School, College, and University. Send your topics and I will prepare them for you.
+          </p>
+          <div class="hero-actions">
+            <a
+              id="heroWhatsappLink"
+              class="btn btn-wa-hero"
+              href="https://wa.me/923492827867"
+              target="_blank"
+              rel="noopener noreferrer"
+              >WhatsApp</a
+            >
+            <a id="heroEmailLink" class="btn btn-yellow" href="mailto:bahar9993ali@gmail.com">Email</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- 2. Intro Line -->
+      <p class="intro">
+        Tap any service or order type below to open its subgroups with a wave animation, share your topics, and send your request via WhatsApp or email.
+      </p>
+
+      <!-- 3. Services & Price List (Interactive with Wave Subgroups) -->
+      <section class="section" aria-labelledby="priceListHeading">
+        <h2 id="priceListHeading" class="section-title">
+          <span class="num-hl">1.</span> Services &amp; Price List
+        </h2>
+        <p class="service-hint">Tap any service to view its subgroups.</p>
+        <div id="serviceListCard" class="price-card"></div>
+      </section>
+
+      <!-- 3b. ETEA Notes -->
+      <section class="section" aria-labelledby="eteaHeading">
+        <h2 id="eteaHeading" class="section-title">
+          <span class="num-hl">2.</span> ETEA Notes
+        </h2>
+        <div class="etea-list">
+          <article class="etea-card etea-card-featured">
+            <div class="etea-header">
+              <h3 class="etea-title">ETEA Normal Post Notes - 600 Rs</h3>
+            </div>
+            <p class="etea-desc">
+              Maths MCQs, English Notes + MCQs, General Knowledge MCQs, Computer Science MCQs, Urdu, and Islamiat - Everything you need is available.
+            </p>
+            <div class="etea-tags" aria-label="Included subjects">
+              <span class="etea-tag">Maths</span>
+              <span class="etea-sep" aria-hidden="true">|</span>
+              <span class="etea-tag">English</span>
+              <span class="etea-sep" aria-hidden="true">|</span>
+              <span class="etea-tag">G.K</span>
+              <span class="etea-sep" aria-hidden="true">|</span>
+              <span class="etea-tag">Computer</span>
+              <span class="etea-sep" aria-hidden="true">|</span>
+              <span class="etea-tag">Urdu</span>
+              <span class="etea-sep" aria-hidden="true">|</span>
+              <span class="etea-tag">Islamiat</span>
+            </div>
+          </article>
+
+          <article class="etea-card">
+            <div class="etea-header">
+              <h3 class="etea-title">Medical ETEA Notes - 400 Rs</h3>
+            </div>
+            <p class="etea-desc">
+              Biology, Chemistry, Physics, English, and Logical Reasoning MCQs &amp; preparation notes for the medical field.
+            </p>
+            <div class="etea-tags" aria-label="Included medical subjects">
+              <span class="etea-tag">Biology</span>
+              <span class="etea-sep" aria-hidden="true">|</span>
+              <span class="etea-tag">Chemistry</span>
+              <span class="etea-sep" aria-hidden="true">|</span>
+              <span class="etea-tag">Physics</span>
+              <span class="etea-sep" aria-hidden="true">|</span>
+              <span class="etea-tag">English</span>
+              <span class="etea-sep" aria-hidden="true">|</span>
+              <span class="etea-tag">MCQs</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Order Type (Multiple Choice Checkboxes) -->
+      <section class="section" aria-labelledby="orderTypeHeading">
+        <h2 id="orderTypeHeading" class="section-title">
+          <span class="num-hl">3.</span> Order Type
+        </h2>
+        <p class="service-hint">Select one or more order types. You can choose multiple options together.</p>
+        <div id="orderTypeList" class="radio-list" role="group" aria-labelledby="orderTypeHeading"></div>
+        <div id="selectedSummary" class="selected-summary" aria-live="polite">
+          <div class="selected-summary-top">
+            <p id="selectedSummaryTitle" class="selected-summary-title">Selected Orders</p>
+            <button id="clearSelectionBtn" class="btn-clear-selection" type="button">Clear all</button>
+          </div>
+          <ul id="selectedSummaryList" class="selected-summary-list"></ul>
+        </div>
+        <p id="errOrderType" class="error-text" role="alert" aria-live="polite"></p>
+      </section>
+
+      <!-- 5. Order Details (no <form> tag by design) -->
+      <section class="section" aria-labelledby="detailsHeading">
+        <h2 id="detailsHeading" class="section-title">
+          <span class="num-hl">4.</span> Order Details
+        </h2>
+
+        <div class="form-card">
+          <div class="field">
+            <label class="field-label" for="studyLevel">Level</label>
+            <select id="studyLevel" class="field-select" aria-describedby="errLevel">
+              <option value="">Select level</option>
+              <option value="School">School</option>
+              <option value="College">College</option>
+              <option value="University">University</option>
+            </select>
+            <p id="errLevel" class="error-text" role="alert" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="subject">Subject</label>
+            <input
+              id="subject"
+              class="field-input"
+              type="text"
+              placeholder="Enter your subject"
+              aria-describedby="errSubject"
+            />
+            <p id="errSubject" class="error-text" role="alert" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="topics">Topics</label>
+            <textarea
+              id="topics"
+              class="field-textarea"
+              placeholder="Write the topics you need covered"
+              aria-describedby="errTopics"
+            ></textarea>
+            <p id="errTopics" class="error-text" role="alert" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="fullName">Name</label>
+            <input
+              id="fullName"
+              class="field-input"
+              type="text"
+              autocomplete="name"
+              placeholder="Enter your name"
+              aria-describedby="errFullName"
+            />
+            <p id="errFullName" class="error-text" role="alert" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="phone">Phone / WhatsApp</label>
+            <input
+              id="phone"
+              class="field-input"
+              type="tel"
+              inputmode="tel"
+              autocomplete="tel"
+              placeholder="03001234567"
+              aria-describedby="errPhone"
+            />
+            <p id="errPhone" class="error-text" role="alert" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="email">Email (optional)</label>
+            <input
+              id="email"
+              class="field-input"
+              type="email"
+              autocomplete="email"
+              placeholder="you@example.com"
+            />
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="deliveryDate">Delivery Date</label>
+            <input
+              id="deliveryDate"
+              class="field-input"
+              type="date"
+              aria-describedby="errDeliveryDate"
+            />
+            <p id="errDeliveryDate" class="error-text" role="alert" aria-live="polite"></p>
+          </div>
+
+          <p id="errSummary" class="summary-error" role="alert" aria-live="polite"></p>
+
+          <div class="send-actions">
+            <button id="sendWhatsappBtn" class="btn btn-whatsapp" type="button">
+              Send via WhatsApp
+            </button>
+            <button id="sendEmailBtn" class="btn btn-email" type="button">
+              Send via Email
+            </button>
+          </div>
+
+          <p class="privacy-hint">
+            Your details are only included in the message you choose to send. Nothing is stored on this website.
+          </p>
+        </div>
+
+        <!-- Clean WhatsApp Message Preview shown after valid submit -->
+        <div id="messagePreview" class="preview-card" role="status" aria-live="polite">
+          <h3 class="preview-heading">Your WhatsApp Message</h3>
+          <p class="preview-sub">
+            Review your order message below. You can open WhatsApp directly or copy the text.
+          </p>
+          <pre id="previewText" class="preview-box"></pre>
+          <div class="preview-actions">
+            <a
+              id="previewWhatsappLink"
+              class="btn btn-whatsapp"
+              href="https://wa.me/923492827867"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Open WhatsApp</a
+            >
+            <button id="copyMessageBtn" class="btn btn-secondary" type="button">
+              Copy Message
+            </button>
+          </div>
+          <p id="copyFeedback" class="copy-feedback"></p>
+        </div>
+      </section>
+
+      <!-- 6. Delivery Time -->
+      <section class="section" aria-labelledby="deliveryHeading">
+        <h2 id="deliveryHeading" class="section-title">
+          <span class="num-hl">5.</span> Delivery Time
+        </h2>
+        <div class="delivery-grid">
+          <div class="delivery-card">
+            <span class="delivery-icon" aria-hidden="true">⚡</span>
+            <span class="delivery-label">Urgent Notes</span>
+            <span class="delivery-time">6 hours</span>
+          </div>
+          <div class="delivery-card">
+            <span class="delivery-icon" aria-hidden="true">📅</span>
+            <span class="delivery-label">Normal Notes</span>
+            <span class="delivery-time">1 to 2 days</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Sample Notes -->
+      <section class="section" aria-labelledby="samplesHeading">
+        <h2 id="samplesHeading" class="section-title">
+          <span class="num-hl">6.</span> Sample Notes
+        </h2>
+        <div class="sample-grid">
+          <article class="sample-card">
+            <span class="sample-icon" aria-hidden="true">🧬</span>
+            <h3 class="sample-title">Sample 1 - Biology Notes</h3>
+            <button
+              class="btn btn-secondary sample-btn"
+              type="button"
+              data-sample-id="biology"
+            >
+              View Sample
+            </button>
+          </article>
+          <article class="sample-card">
+            <span class="sample-icon" aria-hidden="true">💻</span>
+            <h3 class="sample-title">Sample 2 - Computer Notes</h3>
+            <button
+              class="btn btn-secondary sample-btn"
+              type="button"
+              data-sample-id="computer"
+            >
+              View Sample
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- 8. Reviews -->
+      <section class="section" aria-labelledby="reviewsHeading">
+        <div class="reviews-header">
+          <h2 id="reviewsHeading" class="section-title">
+            <span class="num-hl">7.</span> Reviews
+          </h2>
+          <span class="happy-students">100+ Happy Students</span>
+        </div>
+        <div class="reviews-list">
+          <article class="review-card">
+            <p class="review-stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</p>
+            <p class="review-quote">&ldquo;Great notes, well prepared. Thank you!&rdquo;</p>
+            <p class="review-author">&mdash; Ahmed, College Student</p>
+          </article>
+          <article class="review-card">
+            <p class="review-stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</p>
+            <p class="review-quote">&ldquo;The presentation was really good.&rdquo;</p>
+            <p class="review-author">&mdash; Fatima, University Student</p>
+          </article>
+          <article class="review-card">
+            <p class="review-stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</p>
+            <p class="review-quote">&ldquo;Received on time.&rdquo;</p>
+            <p class="review-author">&mdash; Ali, School Student</p>
+          </article>
+        </div>
+      </section>
+
+      <p class="bottom-note">
+        The final price will be confirmed on WhatsApp after reviewing your topics.
+      </p>
+
+      <!-- Big Bottom WhatsApp CTA -->
+      <div class="bottom-cta-wrap">
+        <a
+          id="bottomWhatsappLink"
+          class="btn btn-whatsapp-big"
+          href="https://wa.me/923492827867"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          💬 Order on WhatsApp
+        </a>
+      </div>
+
+      <!-- Custom Notes Request Box (English) -->
+      <section class="custom-request-box" aria-labelledby="customRequestHeading">
+        <span class="custom-request-icon" aria-hidden="true">📩</span>
+        <h2 id="customRequestHeading" class="custom-request-title">
+          Need any other notes?
+        </h2>
+        <p class="custom-request-text">
+          Job test notes, Medical Field notes, MCQs, or any kind of exam preparation notes &mdash; whatever you need, just contact us on WhatsApp. We will prepare it for you.
+        </p>
+        <a
+          id="askWhatsappLink"
+          class="btn btn-ask-whatsapp"
+          href="https://wa.me/923492827867"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          💬 Ask on WhatsApp
+        </a>
+      </section>
+    </main>
+
+    <!-- Sample Notes Preview Modal (pure text, no images) -->
+    <div id="sampleModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="sampleModalTitle">
+      <div class="modal-dialog">
+        <div class="modal-top">
+          <h3 id="sampleModalTitle" class="modal-title">Sample Notes</h3>
+          <button id="sampleModalClose" class="modal-close" type="button" aria-label="Close sample">Close</button>
+        </div>
+        <div id="sampleModalBody" class="sample-content"></div>
+        <div class="modal-actions">
+          <a
+            id="sampleModalWaLink"
+            class="btn btn-whatsapp"
+            href="https://wa.me/923492827867"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      /* =====================================================================
+         SELLER SETTINGS — Edit your WhatsApp number, email, and order types.
+         For SELLER_WHATSAPP, omit "+" and any leading "0" (e.g. "923492827867").
+         ===================================================================== */
+      var SELLER_WHATSAPP = "923492827867";
+      var SELLER_EMAIL = "bahar9993ali@gmail.com";
+      var ORDER_TYPES = [
+        {
+          id: "Study Notes",
+          icon: "📚",
+          title: "Study Notes",
+          info: "Custom study notes for School, College, and University.",
+          note: "Price depends on the number of topics and pages. Longer notes will cost slightly more.",
+          servicePrice: "Starting from 400 Rs",
+          price: "From 400 Rs",
+          subgroups: [
+            { icon: "🏫", label: "School" },
+            { icon: "🎓", label: "College" },
+            { icon: "🏛️", label: "University" }
+          ]
+        },
+        {
+          id: "ETEA Medical",
+          icon: "🩺",
+          title: "ETEA Medical",
+          info: "Medical ETEA MCQs and preparation notes.",
+          servicePrice: "400 Rs",
+          price: "400 Rs",
+          subgroups: [
+            { icon: "🧬", label: "Biology MCQs" },
+            { icon: "⚗️", label: "Chemistry MCQs" },
+            { icon: "⚡", label: "Physics MCQs" },
+            { icon: "📘", label: "English MCQs" }
+          ]
+        },
+        {
+          id: "ETEA Normal Post",
+          icon: "💼",
+          title: "ETEA Normal Post",
+          info: "Complete ETEA Normal Post test preparation notes and MCQs.",
+          servicePrice: "600 Rs",
+          price: "600 Rs",
+          subgroups: [
+            { icon: "🔢", label: "Maths MCQs" },
+            { icon: "📖", label: "English Notes + MCQs" },
+            { icon: "🌍", label: "General Knowledge MCQs" },
+            { icon: "💻", label: "Computer Science MCQs" }
+          ]
+        },
+        {
+          id: "Computer Science",
+          icon: "💻",
+          title: "Computer Science",
+          info: "Programming concepts, Computer MCQs, and IT notes.",
+          servicePrice: "Starting from 400 Rs",
+          price: "From 400 Rs",
+          subgroups: [
+            { icon: "🧑‍💻", label: "Programming" },
+            { icon: "🖥️", label: "Computer MCQs" },
+            { icon: "🌐", label: "IT Notes" }
+          ]
+        },
+        {
+          id: "Maths",
+          icon: "🔢",
+          title: "Maths",
+          info: "Clear step-by-step Maths notes and practice MCQs.",
+          servicePrice: "Starting from 400 Rs",
+          price: "From 400 Rs",
+          subgroups: [
+            { icon: "📐", label: "Maths Notes" },
+            { icon: "✅", label: "Maths MCQs" }
+          ]
+        },
+        {
+          id: "English",
+          icon: "🔤",
+          title: "English",
+          info: "English notes, MCQs, and grammar lessons.",
+          servicePrice: "Starting from 400 Rs",
+          price: "From 400 Rs",
+          subgroups: [
+            { icon: "📄", label: "English Notes" },
+            { icon: "❓", label: "English MCQs" },
+            { icon: "📚", label: "Grammar" }
+          ]
+        },
+        {
+          id: "Assignment",
+          icon: "✍️",
+          title: "Assignment",
+          info: "Well-structured assignment ready for submission.",
+          servicePrice: "300 Rs",
+          price: "300 Rs",
+          subgroups: [
+            { icon: "🏫", label: "School Assignment" },
+            { icon: "🎓", label: "College Assignment" },
+            { icon: "🏛️", label: "University Assignment" }
+          ]
+        },
+        {
+          id: "Presentation",
+          icon: "📊",
+          title: "Presentation",
+          info: "Clean Presentation / Slides prepared on your topic.",
+          servicePrice: "400 Rs",
+          price: "400 Rs",
+          subgroups: [
+            { icon: "🏫", label: "School Presentation" },
+            { icon: "🎓", label: "College Presentation" },
+            { icon: "🏛️", label: "University Presentation" }
+          ]
+        },
+        {
+          id: "Writing Notes",
+          icon: "📝",
+          title: "Writing Notes",
+          info: "Neat handwritten or cleanly typed notes on your topics.",
+          servicePrice: "Starting from 400 Rs",
+          price: "From 400 Rs",
+          subgroups: [
+            { icon: "🖊️", label: "Handwritten Notes" },
+            { icon: "⌨️", label: "Typed Notes" }
+          ]
+        }
+      ];
+
+      var SAMPLES = {
+        biology: {
+          title: "Sample 1 - Biology Notes",
+          body:
+            "Topic: Cell Structure & Key Organelles\n\n" +
+            "1. Cell Membrane\n" +
+            "- Thin, selectively permeable boundary around the cell.\n" +
+            "- Controls entry and exit of nutrients and waste.\n\n" +
+            "2. Nucleus\n" +
+            "- Contains genetic material (DNA) and directs cell activities.\n" +
+            "- Surrounded by a double nuclear envelope with pores.\n\n" +
+            "3. Mitochondria\n" +
+            "- Site of cellular respiration; produces ATP energy.\n" +
+            "- Known as the powerhouse of the cell.\n\n" +
+            "Quick Revision Point:\n" +
+            "Plant cells have a rigid cell wall and chloroplasts; animal cells do not."
+        },
+        computer: {
+          title: "Sample 2 - Computer Notes",
+          body:
+            "Topic: Operating System Fundamentals\n\n" +
+            "1. Definition\n" +
+            "- System software that manages computer hardware and software resources.\n" +
+            "- Acts as a bridge between the user and machine hardware.\n\n" +
+            "2. Core Functions\n" +
+            "- Process Management: Schedules running programs on the CPU.\n" +
+            "- Memory Management: Allocates and frees RAM safely.\n" +
+            "- File Management: Organizes data into files and directories.\n\n" +
+            "Quick Revision Point:\n" +
+            "Common examples include Windows, Linux, macOS, and Android."
+        }
+      };
+
+      (function () {
+        "use strict";
+
+        // Sync WhatsApp and Email links with top config variables
+        var heroWa = document.getElementById("heroWhatsappLink");
+        var heroEm = document.getElementById("heroEmailLink");
+        var bottomWa = document.getElementById("bottomWhatsappLink");
+        var askWa = document.getElementById("askWhatsappLink");
+        if (heroWa) {
+          heroWa.href = "https://wa.me/" + SELLER_WHATSAPP;
+        }
+        if (heroEm) {
+          heroEm.href = "mailto:" + SELLER_EMAIL;
+        }
+        if (bottomWa) {
+          bottomWa.href = "https://wa.me/" + SELLER_WHATSAPP;
+        }
+        if (askWa) {
+          askWa.href =
+            "https://wa.me/" +
+            SELLER_WHATSAPP +
+            "?text=" +
+            encodeURIComponent("Hello Bahar Ali, I need custom notes (job test / medical / exam preparation). Can you help?");
+        }
+
+        // DOM references
+        var serviceListCardEl = document.getElementById("serviceListCard");
+        var orderTypeListEl = document.getElementById("orderTypeList");
+        var errOrderTypeEl = document.getElementById("errOrderType");
+
+        var studyLevelEl = document.getElementById("studyLevel");
+        var subjectEl = document.getElementById("subject");
+        var topicsEl = document.getElementById("topics");
+        var fullNameEl = document.getElementById("fullName");
+        var phoneEl = document.getElementById("phone");
+        var emailEl = document.getElementById("email");
+        var deliveryDateEl = document.getElementById("deliveryDate");
+
+        var errLevelEl = document.getElementById("errLevel");
+        var errSubjectEl = document.getElementById("errSubject");
+        var errTopicsEl = document.getElementById("errTopics");
+        var errFullNameEl = document.getElementById("errFullName");
+        var errPhoneEl = document.getElementById("errPhone");
+        var errDeliveryDateEl = document.getElementById("errDeliveryDate");
+        var errSummaryEl = document.getElementById("errSummary");
+
+        var sendWaBtn = document.getElementById("sendWhatsappBtn");
+        var sendEmailBtn = document.getElementById("sendEmailBtn");
+
+        var messagePreviewEl = document.getElementById("messagePreview");
+        var previewTextEl = document.getElementById("previewText");
+        var previewWaLinkEl = document.getElementById("previewWhatsappLink");
+        var copyMessageBtn = document.getElementById("copyMessageBtn");
+        var copyFeedbackEl = document.getElementById("copyFeedback");
+
+        var selectedSummaryEl = document.getElementById("selectedSummary");
+        var selectedSummaryTitleEl = document.getElementById("selectedSummaryTitle");
+        var selectedSummaryListEl = document.getElementById("selectedSummaryList");
+        var clearSelectionBtn = document.getElementById("clearSelectionBtn");
+
+        var lastBuiltMessage = "";
+        var selectedSubgroups = {};
+
+        // Set minimum delivery date to today
+        var today = new Date();
+        var yyyy = today.getFullYear();
+        var mm = String(today.getMonth() + 1).padStart(2, "0");
+        var dd = String(today.getDate()).padStart(2, "0");
+        deliveryDateEl.setAttribute("min", yyyy + "-" + mm + "-" + dd);
+
+        function replayWaveAnimation(panelEl) {
+          panelEl.classList.remove("is-open");
+          void panelEl.offsetWidth;
+          panelEl.classList.add("is-open");
+        }
+
+        function createWavePanel(subgroups, labelText, onSelectSubgroup) {
+          var panel = document.createElement("div");
+          panel.className = "wave-panel";
+
+          var crest = document.createElement("div");
+          crest.className = "wave-crest";
+          crest.setAttribute("aria-hidden", "true");
+
+          var ripple = document.createElement("span");
+          ripple.className = "wave-ripple-ring";
+          ripple.setAttribute("aria-hidden", "true");
+
+          var label = document.createElement("p");
+          label.className = "subgroup-label";
+          label.textContent = labelText;
+
+          var grid = document.createElement("div");
+          grid.className = "subgroup-grid";
+
+          for (var s = 0; s < subgroups.length; s++) {
+            (function (sub) {
+              var btn = document.createElement("button");
+              btn.type = "button";
+              btn.className = "subgroup-btn";
+              btn.setAttribute("data-subgroup", sub.label);
+
+              var icon = document.createElement("span");
+              icon.setAttribute("aria-hidden", "true");
+              icon.textContent = sub.icon;
+
+              var text = document.createElement("span");
+              text.textContent = sub.label;
+
+              btn.appendChild(icon);
+              btn.appendChild(text);
+
+              btn.addEventListener("click", function (ev) {
+                ev.stopPropagation();
+                onSelectSubgroup(sub.label, btn, grid);
+              });
+
+              grid.appendChild(btn);
+            })(subgroups[s]);
+          }
+
+          panel.appendChild(crest);
+          panel.appendChild(ripple);
+          panel.appendChild(label);
+          panel.appendChild(grid);
+          return panel;
+        }
+
+        function getSelectedOrderItems() {
+          var checkedInputs = orderTypeListEl.querySelectorAll("input.radio-input:checked");
+          var list = [];
+          for (var i = 0; i < checkedInputs.length; i++) {
+            var typeId = checkedInputs[i].value;
+            var subs = selectedSubgroups[typeId] || [];
+            if (subs.length > 0) {
+              list.push(typeId + " (" + subs.join(", ") + ")");
+            } else {
+              list.push(typeId);
+            }
+          }
+          return list;
+        }
+
+        function updateSelectedSummary() {
+          if (!selectedSummaryEl || !selectedSummaryListEl || !selectedSummaryTitleEl) return;
+          var items = getSelectedOrderItems();
+          selectedSummaryListEl.textContent = "";
+          if (items.length === 0) {
+            selectedSummaryEl.classList.remove("is-visible");
+            return;
+          }
+          selectedSummaryTitleEl.textContent =
+            items.length === 1
+              ? "Selected Order (1)"
+              : "Selected Orders (" + items.length + ")";
+          for (var i = 0; i < items.length; i++) {
+            var li = document.createElement("li");
+            li.textContent = items[i];
+            selectedSummaryListEl.appendChild(li);
+          }
+          selectedSummaryEl.classList.add("is-visible");
+        }
+
+        if (clearSelectionBtn) {
+          clearSelectionBtn.addEventListener("click", function () {
+            selectedSubgroups = {};
+            var allItems = orderTypeListEl.querySelectorAll(".order-item");
+            for (var i = 0; i < allItems.length; i++) {
+              var inp = allItems[i].querySelector("input.radio-input");
+              var panel = allItems[i].querySelector(".wave-panel");
+              var activeBtns = allItems[i].querySelectorAll(".subgroup-btn.is-active");
+              if (inp) inp.checked = false;
+              allItems[i].classList.remove("is-selected");
+              if (panel) panel.classList.remove("is-open");
+              for (var b = 0; b < activeBtns.length; b++) {
+                activeBtns[b].classList.remove("is-active");
+              }
+            }
+            updateSelectedSummary();
+          });
+        }
+
+        // Add matching Order Type & Subgroup when clicking from Services list (keeps other selections)
+        function selectOrderTypeAndSubgroup(typeId, subgroupLabel) {
+          var items = orderTypeListEl.querySelectorAll(".order-item");
+          for (var i = 0; i < items.length; i++) {
+            var itemEl = items[i];
+            var checkbox = itemEl.querySelector("input.radio-input");
+            var panel = itemEl.querySelector(".wave-panel");
+            if (checkbox && checkbox.value === typeId) {
+              var wasChecked = checkbox.checked;
+              checkbox.checked = true;
+              itemEl.classList.add("is-selected");
+              if (!selectedSubgroups[typeId]) {
+                selectedSubgroups[typeId] = [];
+              }
+              if (selectedSubgroups[typeId].indexOf(subgroupLabel) === -1) {
+                selectedSubgroups[typeId].push(subgroupLabel);
+              }
+              if (panel) {
+                if (!wasChecked) {
+                  replayWaveAnimation(panel);
+                } else {
+                  panel.classList.add("is-open");
+                }
+                var btns = panel.querySelectorAll(".subgroup-btn");
+                for (var b = 0; b < btns.length; b++) {
+                  var label = btns[b].getAttribute("data-subgroup");
+                  if (selectedSubgroups[typeId].indexOf(label) !== -1) {
+                    btns[b].classList.add("is-active");
+                  }
+                }
+              }
+              errOrderTypeEl.textContent = "";
+              updateSelectedSummary();
+              clearSummaryIfResolved();
+              itemEl.scrollIntoView({ behavior: "smooth", block: "center" });
+              break;
+            }
+          }
+        }
+
+        // Render interactive Services & Price List with wave subgroup panels
+        function renderServiceList() {
+          if (!serviceListCardEl) return;
+          for (var i = 0; i < ORDER_TYPES.length; i++) {
+            (function (item) {
+              var row = document.createElement("div");
+              row.className = "price-row";
+
+              var trigger = document.createElement("button");
+              trigger.type = "button";
+              trigger.className = "price-row-trigger";
+              trigger.setAttribute("aria-expanded", "false");
+
+              var top = document.createElement("div");
+              top.className = "price-row-top";
+
+              var serviceWrap = document.createElement("span");
+              serviceWrap.className = "price-service-wrap";
+
+              var iconSpan = document.createElement("span");
+              iconSpan.className = "cat-icon";
+              iconSpan.setAttribute("aria-hidden", "true");
+              iconSpan.textContent = item.icon;
+
+              var nameSpan = document.createElement("span");
+              nameSpan.className = "price-service";
+              nameSpan.textContent = item.title;
+
+              serviceWrap.appendChild(iconSpan);
+              serviceWrap.appendChild(nameSpan);
+
+              var rightWrap = document.createElement("span");
+              rightWrap.className = "price-right";
+
+              var amountSpan = document.createElement("span");
+              amountSpan.className = "price-amount";
+              amountSpan.textContent = item.servicePrice;
+
+              var chevron = document.createElement("span");
+              chevron.className = "row-chevron";
+              chevron.setAttribute("aria-hidden", "true");
+              chevron.textContent = "▾";
+
+              rightWrap.appendChild(amountSpan);
+              rightWrap.appendChild(chevron);
+
+              top.appendChild(serviceWrap);
+              top.appendChild(rightWrap);
+              trigger.appendChild(top);
+
+              if (item.note) {
+                var noteP = document.createElement("p");
+                noteP.className = "price-note";
+                noteP.textContent = item.note;
+                trigger.appendChild(noteP);
+              }
+
+              var panel = createWavePanel(
+                item.subgroups,
+                "Subgroups — tap one to order",
+                function (subLabel) {
+                  selectOrderTypeAndSubgroup(item.id, subLabel);
+                }
+              );
+
+              trigger.addEventListener("click", function () {
+                var wasOpen = row.classList.contains("is-open");
+                var allRows = serviceListCardEl.querySelectorAll(".price-row");
+                for (var r = 0; r < allRows.length; r++) {
+                  allRows[r].classList.remove("is-open");
+                  var rBtn = allRows[r].querySelector(".price-row-trigger");
+                  var rPanel = allRows[r].querySelector(".wave-panel");
+                  if (rBtn) rBtn.setAttribute("aria-expanded", "false");
+                  if (rPanel) rPanel.classList.remove("is-open");
+                }
+                if (!wasOpen) {
+                  row.classList.add("is-open");
+                  trigger.setAttribute("aria-expanded", "true");
+                  replayWaveAnimation(panel);
+                }
+              });
+
+              row.appendChild(trigger);
+              row.appendChild(panel);
+              serviceListCardEl.appendChild(row);
+            })(ORDER_TYPES[i]);
+          }
+        }
+
+        // Render Order Type checkbox cards (multi-select) with wave subgroup panels
+        function renderOrderTypes() {
+          for (var i = 0; i < ORDER_TYPES.length; i++) {
+            (function (item) {
+              var wrapper = document.createElement("div");
+              wrapper.className = "order-item";
+
+              var card = document.createElement("label");
+              card.className = "radio-card";
+
+              var checkbox = document.createElement("input");
+              checkbox.type = "checkbox";
+              checkbox.name = "orderType";
+              checkbox.className = "radio-input";
+              checkbox.value = item.id;
+
+              var iconSpan = document.createElement("span");
+              iconSpan.className = "cat-icon";
+              iconSpan.setAttribute("aria-hidden", "true");
+              iconSpan.textContent = item.icon;
+
+              var textWrap = document.createElement("span");
+              textWrap.className = "radio-text";
+
+              var titleSpan = document.createElement("span");
+              titleSpan.className = "radio-title";
+              titleSpan.textContent = item.title;
+
+              var infoSpan = document.createElement("span");
+              infoSpan.className = "radio-info";
+              infoSpan.textContent = item.info;
+
+              textWrap.appendChild(titleSpan);
+              textWrap.appendChild(infoSpan);
+
+              var priceSpan = document.createElement("span");
+              priceSpan.className = "radio-price";
+              priceSpan.textContent = item.price;
+
+              card.appendChild(checkbox);
+              card.appendChild(iconSpan);
+              card.appendChild(textWrap);
+              card.appendChild(priceSpan);
+
+              var panel = createWavePanel(
+                item.subgroups,
+                "Choose one or more subgroups (optional)",
+                function (subLabel, btn) {
+                  if (!selectedSubgroups[item.id]) {
+                    selectedSubgroups[item.id] = [];
+                  }
+                  var idx = selectedSubgroups[item.id].indexOf(subLabel);
+                  if (idx !== -1) {
+                    selectedSubgroups[item.id].splice(idx, 1);
+                    btn.classList.remove("is-active");
+                  } else {
+                    selectedSubgroups[item.id].push(subLabel);
+                    btn.classList.add("is-active");
+                  }
+                  if (!checkbox.checked) {
+                    checkbox.checked = true;
+                    wrapper.classList.add("is-selected");
+                  }
+                  errOrderTypeEl.textContent = "";
+                  updateSelectedSummary();
+                  clearSummaryIfResolved();
+                }
+              );
+
+              checkbox.addEventListener("change", function () {
+                if (checkbox.checked) {
+                  wrapper.classList.add("is-selected");
+                  replayWaveAnimation(panel);
+                  errOrderTypeEl.textContent = "";
+                  clearSummaryIfResolved();
+                } else {
+                  wrapper.classList.remove("is-selected");
+                  panel.classList.remove("is-open");
+                  selectedSubgroups[item.id] = [];
+                  var activeBtns = panel.querySelectorAll(".subgroup-btn.is-active");
+                  for (var a = 0; a < activeBtns.length; a++) {
+                    activeBtns[a].classList.remove("is-active");
+                  }
+                }
+                updateSelectedSummary();
+              });
+
+              wrapper.appendChild(card);
+              wrapper.appendChild(panel);
+              orderTypeListEl.appendChild(wrapper);
+            })(ORDER_TYPES[i]);
+          }
+        }
+
+        function countDigits(value) {
+          return value.replace(/\D/g, "").length;
+        }
+
+        function setFieldError(inputEl, errEl, message) {
+          if (message) {
+            errEl.textContent = message;
+            inputEl.classList.add("is-invalid");
+            inputEl.setAttribute("aria-invalid", "true");
+          } else {
+            errEl.textContent = "";
+            inputEl.classList.remove("is-invalid");
+            inputEl.removeAttribute("aria-invalid");
+          }
+        }
+
+        function clearSummaryIfResolved() {
+          var hasError =
+            errOrderTypeEl.textContent !== "" ||
+            errLevelEl.textContent !== "" ||
+            errSubjectEl.textContent !== "" ||
+            errTopicsEl.textContent !== "" ||
+            errFullNameEl.textContent !== "" ||
+            errPhoneEl.textContent !== "" ||
+            errDeliveryDateEl.textContent !== "";
+          if (!hasError) {
+            errSummaryEl.textContent = "";
+          }
+        }
+
+        // Clear individual errors as user updates fields
+        studyLevelEl.addEventListener("change", function () {
+          if (studyLevelEl.value.trim() !== "") {
+            setFieldError(studyLevelEl, errLevelEl, "");
+            clearSummaryIfResolved();
+          }
+        });
+
+        subjectEl.addEventListener("input", function () {
+          if (subjectEl.value.trim() !== "") {
+            setFieldError(subjectEl, errSubjectEl, "");
+            clearSummaryIfResolved();
+          }
+        });
+
+        topicsEl.addEventListener("input", function () {
+          if (topicsEl.value.trim() !== "") {
+            setFieldError(topicsEl, errTopicsEl, "");
+            clearSummaryIfResolved();
+          }
+        });
+
+        fullNameEl.addEventListener("input", function () {
+          if (fullNameEl.value.trim() !== "") {
+            setFieldError(fullNameEl, errFullNameEl, "");
+            clearSummaryIfResolved();
+          }
+        });
+
+        phoneEl.addEventListener("input", function () {
+          if (countDigits(phoneEl.value) >= 10) {
+            setFieldError(phoneEl, errPhoneEl, "");
+            clearSummaryIfResolved();
+          }
+        });
+
+        deliveryDateEl.addEventListener("change", function () {
+          if (deliveryDateEl.value.trim() !== "") {
+            setFieldError(deliveryDateEl, errDeliveryDateEl, "");
+            clearSummaryIfResolved();
+          }
+        });
+
+        function validateAll() {
+          var firstBadEl = null;
+          var valid = true;
+
+          var selectedItems = getSelectedOrderItems();
+          if (selectedItems.length === 0) {
+            errOrderTypeEl.textContent = "Please select at least one order type.";
+            valid = false;
+            firstBadEl = orderTypeListEl.querySelector("input.radio-input");
+          } else {
+            errOrderTypeEl.textContent = "";
+          }
+
+          if (studyLevelEl.value.trim() === "") {
+            setFieldError(studyLevelEl, errLevelEl, "Please select a level.");
+            valid = false;
+            if (!firstBadEl) firstBadEl = studyLevelEl;
+          } else {
+            setFieldError(studyLevelEl, errLevelEl, "");
+          }
+
+          if (subjectEl.value.trim() === "") {
+            setFieldError(subjectEl, errSubjectEl, "Please enter the subject.");
+            valid = false;
+            if (!firstBadEl) firstBadEl = subjectEl;
+          } else {
+            setFieldError(subjectEl, errSubjectEl, "");
+          }
+
+          if (topicsEl.value.trim() === "") {
+            setFieldError(topicsEl, errTopicsEl, "Please write the topics.");
+            valid = false;
+            if (!firstBadEl) firstBadEl = topicsEl;
+          } else {
+            setFieldError(topicsEl, errTopicsEl, "");
+          }
+
+          if (fullNameEl.value.trim() === "") {
+            setFieldError(fullNameEl, errFullNameEl, "Please enter your name.");
+            valid = false;
+            if (!firstBadEl) firstBadEl = fullNameEl;
+          } else {
+            setFieldError(fullNameEl, errFullNameEl, "");
+          }
+
+          if (countDigits(phoneEl.value) < 10) {
+            setFieldError(phoneEl, errPhoneEl, "Please enter a valid phone / WhatsApp number.");
+            valid = false;
+            if (!firstBadEl) firstBadEl = phoneEl;
+          } else {
+            setFieldError(phoneEl, errPhoneEl, "");
+          }
+
+          if (deliveryDateEl.value.trim() === "") {
+            setFieldError(deliveryDateEl, errDeliveryDateEl, "Please choose a delivery date.");
+            valid = false;
+            if (!firstBadEl) firstBadEl = deliveryDateEl;
+          } else {
+            setFieldError(deliveryDateEl, errDeliveryDateEl, "");
+          }
+
+          if (!valid) {
+            errSummaryEl.textContent = "Please fix the highlighted fields above.";
+            if (firstBadEl && typeof firstBadEl.focus === "function") {
+              firstBadEl.focus();
+            }
+          } else {
+            errSummaryEl.textContent = "";
+          }
+
+          return valid ? selectedItems : null;
+        }
+
+        function buildMessage(selectedItems) {
+          var lines = [];
+          if (selectedItems.length === 1) {
+            lines.push("Order Type: " + selectedItems[0]);
+          } else {
+            lines.push("Order Types:");
+            for (var i = 0; i < selectedItems.length; i++) {
+              lines.push("- " + selectedItems[i]);
+            }
+          }
+          lines.push("Level: " + studyLevelEl.value.trim());
+          lines.push("Subject: " + subjectEl.value.trim());
+          lines.push("Topics: " + topicsEl.value.trim());
+          lines.push("Name: " + fullNameEl.value.trim());
+          lines.push("Phone / WhatsApp: " + phoneEl.value.trim());
+
+          var emailVal = emailEl.value.trim();
+          if (emailVal !== "") {
+            lines.push("Email: " + emailVal);
+          }
+
+          lines.push("Delivery Date: " + deliveryDateEl.value.trim());
+          return lines.join("\n");
+        }
+
+        function showPreview(message, waUrl) {
+          lastBuiltMessage = message;
+          previewTextEl.textContent = message;
+          previewWaLinkEl.href = waUrl;
+          copyFeedbackEl.textContent = "";
+          messagePreviewEl.classList.add("is-visible");
+          messagePreviewEl.scrollIntoView({ behavior: "auto", block: "nearest" });
+        }
+
+        function openInNewTab(url) {
+          var link = document.createElement("a");
+          link.href = url;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+        }
+
+        sendWaBtn.addEventListener("click", function () {
+          var selectedItems = validateAll();
+          if (!selectedItems) {
+            return;
+          }
+          var message = buildMessage(selectedItems);
+          var waUrl =
+            "https://wa.me/" +
+            SELLER_WHATSAPP +
+            "?text=" +
+            encodeURIComponent(message);
+          showPreview(message, waUrl);
+          openInNewTab(waUrl);
+        });
+
+        sendEmailBtn.addEventListener("click", function () {
+          var selectedItems = validateAll();
+          if (!selectedItems) {
+            return;
+          }
+          var message = buildMessage(selectedItems);
+          var waUrl =
+            "https://wa.me/" +
+            SELLER_WHATSAPP +
+            "?text=" +
+            encodeURIComponent(message);
+          showPreview(message, waUrl);
+          var mailSubject =
+            selectedItems.length > 1
+              ? "Multiple Notes Order Request"
+              : selectedItems[0] + " Request";
+          var mailUrl =
+            "mailto:" +
+            SELLER_EMAIL +
+            "?subject=" +
+            encodeURIComponent(mailSubject) +
+            "&body=" +
+            encodeURIComponent(message);
+          window.location.href = mailUrl;
+        });
+
+        copyMessageBtn.addEventListener("click", function () {
+          if (!lastBuiltMessage) {
+            return;
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(lastBuiltMessage).then(
+              function () {
+                copyFeedbackEl.textContent = "Message copied.";
+              },
+              function () {
+                fallbackCopy(lastBuiltMessage);
+              }
+            );
+          } else {
+            fallbackCopy(lastBuiltMessage);
+          }
+        });
+
+        function fallbackCopy(text) {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "absolute";
+          ta.style.left = "-9999px";
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand("copy");
+            copyFeedbackEl.textContent = "Message copied.";
+          } catch (err) {
+            copyFeedbackEl.textContent = "Please select and copy the message above.";
+          }
+          document.body.removeChild(ta);
+        }
+
+        // Sample Notes Modal
+        var sampleModalEl = document.getElementById("sampleModal");
+        var sampleModalTitleEl = document.getElementById("sampleModalTitle");
+        var sampleModalBodyEl = document.getElementById("sampleModalBody");
+        var sampleModalCloseEl = document.getElementById("sampleModalClose");
+        var sampleModalWaEl = document.getElementById("sampleModalWaLink");
+
+        function openSampleModal(sampleId) {
+          var sample = SAMPLES[sampleId];
+          if (!sample) {
+            return;
+          }
+          sampleModalTitleEl.textContent = sample.title;
+          sampleModalBodyEl.textContent = sample.body;
+          sampleModalWaEl.href =
+            "https://wa.me/" +
+            SELLER_WHATSAPP +
+            "?text=" +
+            encodeURIComponent("Hello Bahar Ali, I saw " + sample.title + " and would like to order notes.");
+          sampleModalEl.classList.add("is-open");
+          sampleModalCloseEl.focus();
+        }
+
+        function closeSampleModal() {
+          sampleModalEl.classList.remove("is-open");
+        }
+
+        var sampleButtons = document.querySelectorAll(".sample-btn");
+        for (var s = 0; s < sampleButtons.length; s++) {
+          (function (btn) {
+            btn.addEventListener("click", function () {
+              openSampleModal(btn.getAttribute("data-sample-id"));
+            });
+          })(sampleButtons[s]);
+        }
+
+        sampleModalCloseEl.addEventListener("click", closeSampleModal);
+        sampleModalEl.addEventListener("click", function (ev) {
+          if (ev.target === sampleModalEl) {
+            closeSampleModal();
+          }
+        });
+        document.addEventListener("keydown", function (ev) {
+          if (ev.key === "Escape" && sampleModalEl.classList.contains("is-open")) {
+            closeSampleModal();
+          }
+        });
+
+        renderServiceList();
+        renderOrderTypes();
+      })();
+    </script>
+  </body>
+</html>

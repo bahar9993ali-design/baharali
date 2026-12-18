@@ -1,0 +1,6 @@
+{
+  "name": "Bahar Ali — Study Notes",
+  "description": "Order custom Study Notes, Presentations, and Assignments for School, College, and University directly via WhatsApp or email.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
